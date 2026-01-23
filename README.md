@@ -28,9 +28,6 @@ This project follows a typical two-AZ web architecture:
 - **NAT Gateways** enable outbound internet access for private instances
 - **S3** stores your static website files (HTML/CSS/JS)
 
-> Put your architecture image in the repo at: `assets/reference-architecture.png`  
-> (Recommended: use the diagram from the project materials/slides.)
-
 ---
 
 ## What You’ll Learn
@@ -45,8 +42,6 @@ Aligned to the project agenda and outcomes:
 - **Load Balancing:** Configure an ALB + Target Group + health checks  
 - **Scalability & Automation:** Launch Templates + Auto Scaling Groups (ASG)  
 - **DNS & SSL:** Route 53 records + ACM certificate attached to ALB (HTTPS)
-
-(These items match the provided agenda/slide deck.) :contentReference[oaicite:2]{index=2} :contentReference[oaicite:3]{index=3}
 
 ---
 
@@ -63,7 +58,7 @@ Aligned to the project agenda and outcomes:
 ### Strongly Recommended
 - A text editor (VS Code)
 - Terminal access (Mac/Linux terminal or Windows PowerShell)
-- A simple static website ready to upload (or use the sample in `/website`)
+- A simple static website ready to upload (or use AI Tools to help build)
 
 ---
 
@@ -81,9 +76,6 @@ Some resources in this project are **not Free Tier**, especially:
 ---
 
 ## Project Checklist (Your Step-by-Step Build)
-
-> This follows the project flow from the agenda deck:
-> Network → Security → S3 → IAM → Bastion/EC2 → Apache → ALB → Route 53 + ACM → ASG → Wrap-up 
 
 ### 1) Network Setup (VPC + Subnets + Routes)
 **Goal:** Build the foundational AWS network environment.

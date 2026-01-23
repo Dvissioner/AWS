@@ -13,6 +13,33 @@ By the end, you’ll have:
 > - Slide deck (PDF): [AWS 101](https://github.com/Black-IT-Academy/AWS101/blob/main/assets/Project%201%20Agenda.pdf)
 > - Agenda (PDF): : [Architecture](https://github.com/Black-IT-Academy/AWS101/blob/main/assets/AWS101_Architecture.png) 
 
+## Table of Contents
+
+- [Reference Architecture](#reference-architecture)
+- [What You’ll Learn](#what-youll-learn)
+- [Prerequisites](#prerequisites)
+  - [Required](#required)
+  - [Strongly Recommended](#strongly-recommended)
+- [⚠️ Cost Warning (Read This)](#️-cost-warning-read-this)
+- [Project Checklist (Your Step-by-Step Build)](#project-checklist-your-step-by-step-build)
+  - [1) Network Setup (VPC + Subnets + Routes)](#1-network-setup-vpc--subnets--routes)
+  - [2) Security Groups (Minimum Recommended Rules)](#2-security-groups-minimum-recommended-rules)
+  - [3) Upload Application Code (S3)](#3-upload-application-code-s3)
+  - [4) IAM Permissions (EC2 → S3 Access)](#4-iam-permissions-ec2--s3-access)
+  - [5) Bastion Host + Private Web Servers](#5-bastion-host--private-web-servers)
+  - [6) Install Apache + Deploy Website Files](#6-install-apache--deploy-website-files)
+  - [7) Load Balancing Setup (ALB + Target Group)](#7-load-balancing-setup-alb--target-group)
+  - [8) Domain + SSL (Route 53 + ACM)](#8-domain--ssl-route-53--acm)
+  - [9) Auto Scaling (Launch Template + ASG)](#9-auto-scaling-launch-template--asg)
+- [Acceptance Criteria (What “Done” Looks Like)](#acceptance-criteria-what-done-looks-like)
+- [What to Submit (Portfolio Deliverables)](#what-to-submit-portfolio-deliverables)
+- [Common Troubleshooting](#common-troubleshooting)
+- [Cleanup (Do This To Avoid Charges)](#cleanup-do-this-to-avoid-charges)
+- [Stretch Goals (Optional Enhancements)](#stretch-goals-optional-enhancements)
+- [BITA Community Notes](#bita-community-notes)
+- [License](#license)
+- [Acknowledgements](#acknowledgements)
+
 ---
 
 ## Reference Architecture

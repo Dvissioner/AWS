@@ -17,7 +17,7 @@ By the end, you’ll have:
 
 ## Reference Architecture
 
-'![alt text](assets/AWS101_Architecture.png)'
+![alt text](assets/AWS101_Architecture.png)
 
 This project follows a typical two-AZ web architecture:
 - **Route 53** receives DNS requests from end users

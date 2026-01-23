@@ -10,8 +10,8 @@ By the end, you’ll have:
 - **Auto Scaling** configured for resiliency and growth
 
 > **Project Materials (Agenda + Slides):**  
-> - Slide deck (PDF): docs/Slide Deck 
-> - Agenda (PDF): : docs/Agenda  
+> - Slide deck (PDF): [AWS 101](https://github.com/Black-IT-Academy/AWS101/blob/main/assets/Project%201%20Agenda.pdf)
+> - Agenda (PDF): : [Architecture](https://github.com/Black-IT-Academy/AWS101/blob/main/assets/AWS101_Architecture.png) 
 
 ---
 

@@ -17,7 +17,7 @@ By the end, you’ll have:
 
 ## Reference Architecture
 
-https://github.com/Black-IT-Academy/AWS101/blob/934471c9ae0c9bb8e0f6b7ae282a9bf8115ec033/assets/AWS101_Architecture.png
+'![alt text](assets/AWS101_Architecture.png)'
 
 This project follows a typical two-AZ web architecture:
 - **Route 53** receives DNS requests from end users
